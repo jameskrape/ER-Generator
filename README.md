@@ -3,8 +3,8 @@
 ![ER-Generator: the ER Paperwork window beside the /er command it writes](docs/images/readme-title-er-generator.png)
 
 <p align="center">
-  <a href="https://github.com/jameskbb/ER-Generator/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jameskbb/ER-Generator?style=for-the-badge&logo=github&logoColor=white&label=Release&color=d63031"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskbb/ER-Generator?style=for-the-badge&label=License&color=blue"></a>
+  <a href="https://github.com/jameskrape/ER-Generator/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jameskrape/ER-Generator?style=for-the-badge&logo=github&logoColor=white&label=Release&color=d63031"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskrape/ER-Generator?style=for-the-badge&label=License&color=blue"></a>
   <a href="#run-it"><img alt="Java 8+" src="https://img.shields.io/badge/Java-8%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></a>
   <a href="#run-it"><img alt="Desktop: Windows, macOS, Linux" src="https://img.shields.io/badge/Desktop-Windows%20%7C%20macOS%20%7C%20Linux-23476b?style=for-the-badge"></a>
 </p>
@@ -19,7 +19,7 @@ pipe-separated list of injuries. Typing that by hand is slow and easy to get
 wrong. ER-Generator turns it into a form: fill in the patient, pick the
 hospital, press **Generate**, and the finished command is already on your
 clipboard. To get it, grab the jar from the
-[latest release](https://github.com/jameskbb/ER-Generator/releases/latest)
+[latest release](https://github.com/jameskrape/ER-Generator/releases/latest)
 (details in [Run it](#run-it)).
 
 ![The ER Paperwork window: City ID 42, time 200, Sandy Shores selected, two injuries in the reason box, and the generated /er command in the output field](docs/images/er-generator-window.png)
@@ -58,7 +58,7 @@ rebuild.
 You need Java 8 or newer.
 
 1. Download `ER.Generator.v1.0.jar` from the
-   [latest release](https://github.com/jameskbb/ER-Generator/releases/latest).
+   [latest release](https://github.com/jameskrape/ER-Generator/releases/latest).
 2. Double-click it, or run:
 
    ```sh
