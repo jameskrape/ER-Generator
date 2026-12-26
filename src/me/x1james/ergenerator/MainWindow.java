@@ -2,12 +2,12 @@
  * 
  * Hospital ER Command Generator
  * 
- * by @x1-james on Github
+ * by @jameskrape on Github
  * 
  * Made for use with FiveM servers utilizing the "/er" command.
  * 
  * Licensed under MIT License
- * Copyright (c) 2020 @x1-james
+ * Copyright (c) 2020 @jameskrape
  * 
  * Don't forget attribution! :)
  * 
@@ -103,7 +103,7 @@ public class MainWindow {
 		lblMainTitle.setHorizontalAlignment(SwingConstants.CENTER);
 		frmMainFrame.getContentPane().add(lblMainTitle);
 
-		JLabel lblWatermark = new JLabel("by @x1-James on Github");
+		JLabel lblWatermark = new JLabel("by @jameskrape on Github");
 		lblWatermark.setForeground(new Color(0, 0, 0));
 		lblWatermark.setBounds(135, 401, 391, 22);
 		lblWatermark.setFont(new Font("Tahoma", Font.PLAIN, 12));
